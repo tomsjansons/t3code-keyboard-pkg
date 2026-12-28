@@ -1,6 +1,6 @@
 pkgbase = t3code-keyboard-bin
-	pkgdesc = T3 Code with a keyboard shortcuts panel and vim mode (fork of pingdotgg/t3code)
-	pkgver = 0.1.16.kb.3
+	pkgdesc = T3 Code with keyboard hints and vim mode (fork of pingdotgg/t3code)
+	pkgver = 0.1.18.kb.5
 	pkgrel = 1
 	url = https://github.com/tomsjansons/t3code
 	arch = x86_64
@@ -35,15 +35,15 @@ pkgbase = t3code-keyboard-bin
 	depends = xdg-utils
 	depends = zlib
 	optdepends = openai-codex: use the system-installed Codex CLI
-	provides = t3code=0.1.16
+	provides = t3code=0.1.18
 	conflicts = t3code
 	conflicts = t3code-bin
 	conflicts = t3code-nightly-bin
 	options = !debug
 	options = !strip
-	source = t3code-keyboard-0.1.16-kb.3-LICENSE::https://raw.githubusercontent.com/tomsjansons/t3code/v0.1.16-kb.3/LICENSE
-	source = t3code-keyboard-0.1.16-kb.3-x86_64.AppImage::https://github.com/tomsjansons/t3code/releases/download/v0.1.16-kb.3/t3code-keyboard-0.1.16-kb.3-x86_64.AppImage
+	source = t3code-keyboard-0.1.18-kb.5-LICENSE::https://raw.githubusercontent.com/tomsjansons/t3code/v0.1.18-kb.5/LICENSE
+	source = t3code-keyboard-0.1.18-kb.5-x86_64.AppImage::https://github.com/tomsjansons/t3code/releases/download/v0.1.18-kb.5/t3code-keyboard-0.1.18-kb.5-x86_64.AppImage
 	sha256sums = 935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43
-	sha256sums = 57fb8567f11254089798703598803356ba6baf329da27636fda308c97de076c6
+	sha256sums = 02cefb6a525c7b7c9c79bf54efc4e99df72d53e021f61dd7903061e9c1e82aef
 
 pkgname = t3code-keyboard-bin

@@ -1,13 +1,13 @@
 # Maintainer: Toms Jansons
 #
-# T3 Code with keyboard extras (shortcuts panel, vim mode in the composer), repackaged from the
+# T3 Code with keyboard extras (keyboard hints, vim mode in the composer), repackaged from the
 # AppImage that the fork's .github/workflows/fork-release.yml builds. That workflow rewrites
 # pkgver and sha256sums on every release and pushes this file to the PKGBUILD repository that
 # paru reads; see packaging/fork/README.md.
 pkgname=t3code-keyboard-bin
-pkgver=0.1.16.kb.3
+pkgver=0.1.18.kb.5
 pkgrel=1
-pkgdesc='T3 Code with a keyboard shortcuts panel and vim mode (fork of pingdotgg/t3code)'
+pkgdesc='T3 Code with keyboard hints and vim mode (fork of pingdotgg/t3code)'
 arch=('x86_64')
 url='https://github.com/tomsjansons/t3code'
 license=('MIT')
@@ -53,7 +53,7 @@ _appimage="t3code-keyboard-${_version}-x86_64.AppImage"
 source=("t3code-keyboard-${_version}-LICENSE::https://raw.githubusercontent.com/tomsjansons/t3code/v${_version}/LICENSE"
         "${_appimage}::${url}/releases/download/v${_version}/${_appimage}")
 sha256sums=('935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43'
-            '57fb8567f11254089798703598803356ba6baf329da27636fda308c97de076c6')
+            '02cefb6a525c7b7c9c79bf54efc4e99df72d53e021f61dd7903061e9c1e82aef')
 
 prepare() {
   chmod +x "$srcdir/$_appimage"
