@@ -5,7 +5,7 @@
 # pkgver and sha256sums on every release and pushes this file to the PKGBUILD repository that
 # paru reads; see packaging/fork/README.md.
 pkgname=t3code-keyboard-bin
-pkgver=0.1.18.kb.7
+pkgver=0.1.18.kb.8
 pkgrel=1
 pkgdesc='T3 Code with keyboard hints and vim mode (fork of pingdotgg/t3code)'
 arch=('x86_64')
@@ -53,7 +53,7 @@ _appimage="t3code-keyboard-${_version}-x86_64.AppImage"
 source=("t3code-keyboard-${_version}-LICENSE::https://raw.githubusercontent.com/tomsjansons/t3code/v${_version}/LICENSE"
         "${_appimage}::${url}/releases/download/v${_version}/${_appimage}")
 sha256sums=('935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43'
-            '8ada8aa3ee719b4b5543dd795120f80d81b03344639f503c7a6bfa2cd7d3fa1e')
+            'cc1e73de4acb53384400921b8eb339d8b2fadf46faef88760b1413e49f573df1')
 
 prepare() {
   chmod +x "$srcdir/$_appimage"

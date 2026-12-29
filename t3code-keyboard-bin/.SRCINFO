@@ -1,6 +1,6 @@
 pkgbase = t3code-keyboard-bin
 	pkgdesc = T3 Code with keyboard hints and vim mode (fork of pingdotgg/t3code)
-	pkgver = 0.1.18.kb.7
+	pkgver = 0.1.18.kb.8
 	pkgrel = 1
 	url = https://github.com/tomsjansons/t3code
 	arch = x86_64
@@ -41,9 +41,9 @@ pkgbase = t3code-keyboard-bin
 	conflicts = t3code-nightly-bin
 	options = !debug
 	options = !strip
-	source = t3code-keyboard-0.1.18-kb.7-LICENSE::https://raw.githubusercontent.com/tomsjansons/t3code/v0.1.18-kb.7/LICENSE
-	source = t3code-keyboard-0.1.18-kb.7-x86_64.AppImage::https://github.com/tomsjansons/t3code/releases/download/v0.1.18-kb.7/t3code-keyboard-0.1.18-kb.7-x86_64.AppImage
+	source = t3code-keyboard-0.1.18-kb.8-LICENSE::https://raw.githubusercontent.com/tomsjansons/t3code/v0.1.18-kb.8/LICENSE
+	source = t3code-keyboard-0.1.18-kb.8-x86_64.AppImage::https://github.com/tomsjansons/t3code/releases/download/v0.1.18-kb.8/t3code-keyboard-0.1.18-kb.8-x86_64.AppImage
 	sha256sums = 935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43
-	sha256sums = 8ada8aa3ee719b4b5543dd795120f80d81b03344639f503c7a6bfa2cd7d3fa1e
+	sha256sums = cc1e73de4acb53384400921b8eb339d8b2fadf46faef88760b1413e49f573df1
 
 pkgname = t3code-keyboard-bin
